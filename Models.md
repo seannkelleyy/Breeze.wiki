@@ -3,11 +3,17 @@ Entities
 <details>
 <summary>Income</summary>
     - int Id
+
     - string UserId
+
     - string Name
+
     - dateTime Date
+
     - decimal Amount
+
     - budget Budget
+
 </details>
 <details>
 <summary>Budget</summary>
