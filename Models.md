@@ -1,31 +1,40 @@
 Entities
 Entities
 
-- Income
+<details>
+<summary>Income</summary>
     - int Id
     - string UserId
     - string Name
     - dateTime Date
     - decimal Amount
     - budget Budget
-- Budget
+</details>
+<details>
+<summary>Budget</summary>
     - int Id
     - string UserId
     - dateTime Date
     - decimal MonthlyIncome
     - decimal MonthlySavings
-- User
+</details>
+<details>
+<summary>User</summary>
     - int Id
     - string UserId
     - int Role
-- Expense
+</details>
+<details>
+<summary>Expense</summary>
     - int Id
     - string Name
     - decimal Amount
     - dateTime Date
     - category Category
     - string UserId
-- Category
+</details>
+<details>
+<summary>Category</summary>
     - int Id
     - string Name
     - decimal Budget
@@ -33,6 +42,6 @@ Entities
     - dateTime Date
     - string UserId
     - int BudgetId
-
+</details>
 
 Domain Model
