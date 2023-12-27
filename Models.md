@@ -4,6 +4,7 @@ Entities
 <summary>Income</summary>
 
     int Id
+
     string UserId
 
     string Name
