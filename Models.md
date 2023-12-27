@@ -80,5 +80,9 @@
 ## Data Model
 
 ## Braid Log
+This keeps track of issues, blocks, decisions and other major actions on this project.
+This must be downloaded, edited, then you must edit this page and add the BRAID log back as a link. Looking for better ways to do this.
 
-[Breeze BRAID Log.xlsx](https://github.com/seannkelleyy/Breeze/files/13781584/Breeze.BRAID.Log.xlsx)
+[Breeze.BRAID.Log.xlsx](https://github.com/seannkelleyy/Breeze/files/13781640/Breeze.BRAID.Log.xlsx)
+
+
