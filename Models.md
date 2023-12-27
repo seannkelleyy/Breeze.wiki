@@ -2,6 +2,7 @@ Entities
 
 <details>
 <summary>Income</summary>
+
     - int Id
 
     - string UserId
