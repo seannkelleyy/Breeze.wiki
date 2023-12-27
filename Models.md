@@ -3,13 +3,13 @@ Entities
 <details>
 <summary>Income</summary>
 
-    - int Id
+    int Id
 
-    - string UserId
+    string UserId
 
-    - string Name
+    string Name
 
-    - dateTime Date
+    dateTime Date
 
     - decimal Amount
 
