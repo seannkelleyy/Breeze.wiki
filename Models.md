@@ -27,6 +27,8 @@
 
     decimal MonthlyIncome
 
+    decimal MonthlyExpenses
+
     decimal MonthlySavings
 
 </details>
