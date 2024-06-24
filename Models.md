@@ -1,61 +1,19 @@
 ## Entities
 
 <details>
-<summary>Income</summary>
-
-    int Id
-
-    string UserId
-
-    string Name
-
-    dateTime Date
-
-    decimal Amount
-
-    budget Budget
-
-</details>
-<details>
 <summary>Budget</summary>
 
     int Id
 
     string UserId
 
-    dateTime Date
-
     decimal MonthlyIncome
 
     decimal MonthlyExpenses
 
-    decimal MonthlySavings
+    int Year
 
-</details>
-<details>
-<summary>User</summary>
-
-    int Id
-
-    string UserId
-
-    int Role
-
-</details>
-<details>
-<summary>Expense</summary>
-
-    int Id
-
-    string Name
-
-    decimal Amount
-
-    dateTime Date
-
-    category Category
-
-    string UserId
+    int Month
 
 </details>
 <details>
@@ -63,17 +21,67 @@
 
     int Id
 
+    string UserId
+
     string Name
 
-    decimal Budget
+    int BudgetId
+
+    decimal Allocation
 
     decimal CurrentSpend
 
-    dateTime Date
+</details>
+<details>
+<summary>Income</summary>
+
+    int Id
 
     string UserId
 
     int BudgetId
+
+    string Name
+
+    decimal Amount
+
+    int Year
+
+    int Month
+
+    int Day
+
+</details>
+<details>
+<summary>Expense</summary>
+
+    int Id
+
+    string UserId
+
+    int CategoryId
+
+    string Name
+
+    decimal Amount
+
+    int Year
+
+    int Month
+
+    int Day
+
+</details>
+<details>
+<summary>Goal</summary>
+
+    int Id
+
+    string UserId
+
+    string Description
+
+    bool IsCompleted
 
 </details>
 
