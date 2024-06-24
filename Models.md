@@ -86,8 +86,11 @@
 </details>
 
 ## Domain Model
+![Screenshot 2024-06-24 145554](https://github.com/seannkelleyy/Breeze/assets/94130791/62a770ab-3dad-4198-99af-ecde78040054)
 
 ## Data Model
+![Screenshot 2024-06-24 145603](https://github.com/seannkelleyy/Breeze/assets/94130791/30201e27-7550-4860-9397-b93400f9d4bb)
+
 
 ## Braid Log
 This keeps track of issues, blocks, decisions and other major actions on this project.
