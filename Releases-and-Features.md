@@ -3,9 +3,9 @@
 - Login and Profiles
 - UI that displays categories
 - Ability to set budgets and add expenses
-
-# Eventual Features
 - Goals
+
+# Eventual Features That I May Add
 - Transaction scraping from accounts
 - Net worth that tracks values for home and vehicles
 - Ability to see change in spending over time
